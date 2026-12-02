@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "33dp4LmtDwg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Lissaa\\Desktop\\college\\Лузгина\\velodrive_csharp\\VeloDrive\\VeloDrive.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Lissaa\\.nuget\\packages\\microsoft.data.sqlite\\8.0.34\\microsoft.data.sqlite.8.0.34.nupkg.sha512",
+    "C:\\Users\\Lissaa\\.nuget\\packages\\microsoft.data.sqlite.core\\8.0.34\\microsoft.data.sqlite.core.8.0.34.nupkg.sha512",
+    "C:\\Users\\Lissaa\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.13\\sqlitepclraw.bundle_e_sqlite3.2.1.13.nupkg.sha512",
+    "C:\\Users\\Lissaa\\.nuget\\packages\\sqlitepclraw.core\\2.1.13\\sqlitepclraw.core.2.1.13.nupkg.sha512",
+    "C:\\Users\\Lissaa\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.13\\sqlitepclraw.lib.e_sqlite3.2.1.13.nupkg.sha512",
+    "C:\\Users\\Lissaa\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.13\\sqlitepclraw.provider.e_sqlite3.2.1.13.nupkg.sha512",
+    "C:\\Users\\Lissaa\\.nuget\\packages\\system.memory\\4.5.3\\system.memory.4.5.3.nupkg.sha512"
+  ],
+  "logs": []
+}
